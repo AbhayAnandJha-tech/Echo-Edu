@@ -30,7 +30,7 @@ const LANG_TO_VOICE = {
 const DEFAULT_VOICE = 'en-IN-NeerjaNeural';
 
 app.use(cors({
-  origin: (origin, callback) => callback(null, true), // allow any origin (Vercel, localhost, etc.)
+  origin: (origin, cb) => cb(null, true),   // allow all origins (Vercel, localhost, etc.)
   credentials: true,
 }));
 app.use(express.json({ limit: '50mb' }));

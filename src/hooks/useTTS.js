@@ -1,9 +1,8 @@
 import { useCallback, useRef, useState } from 'react';
 
-// In production: set VITE_API_BASE to your Render backend URL
-// e.g. https://echoedu-server.onrender.com/api
-// Locally: falls back to http://localhost:3001/api
-const API_BASE = import.meta.env.VITE_API_BASE || 'http://localhost:3001/api';
+// In production: set VITE_API_URL=https://your-backend.onrender.com/api
+// In local dev: falls back to localhost:3001
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
 
 // ─── Text cleaning for TTS ────────────────────────────────────────────────────
 /**
