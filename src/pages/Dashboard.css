@@ -585,26 +585,61 @@
 }
 
 /* ─────────────────────────────────────────────
-   HIGH CONTRAST MODE
+   HIGH CONTRAST MODE  — rich dark theme
+   Pure black bg, crisp white text, vivid yellow accents
 ───────────────────────────────────────────── */
-.high-contrast .dashboard-main  { background: #000 !important; color: #fff !important; }
+
+/* Base surfaces */
+.high-contrast .dashboard-page       { background: #0a0a0a !important; }
+.high-contrast .dashboard-main       { background: #0a0a0a !important; color: #f0f0f0 !important; }
+
+/* Sidebar */
+.high-contrast .dashboard-sidebar    { background: #111 !important; border-right: 2px solid #ffd400 !important; }
+.high-contrast .sidebar-item         { color: #d0d0d0 !important; }
+.high-contrast .sidebar-item:hover,
+.high-contrast .sidebar-item.active  { background: rgba(255,212,0,.18) !important; color: #ffd400 !important; }
+.high-contrast .logo-echo            { color: #fff !important; }
+.high-contrast .logo-edu             { color: #ffd400 !important; }
+.high-contrast .a11y-label           { color: rgba(255,255,255,.6) !important; }
+.high-contrast .a11y-btn             { background: #1a1a1a !important; border-color: #555 !important; color: #e0e0e0 !important; }
+.high-contrast .a11y-btn:hover       { background: #2a2a2a !important; border-color: #ffd400 !important; }
+.high-contrast .a11y-btn.active      { background: #1a3a6e !important; border-color: #4fc3f7 !important; color: #fff !important; }
+
+/* Cards */
 .high-contrast .step-card,
 .high-contrast .career-card,
-.high-contrast .cta-card         { background: #111 !important; border-color: #fff !important; color: #fff !important; }
-.high-contrast .dashboard-welcome,
-.high-contrast .section-title,
+.high-contrast .cta-card             { background: #141414 !important; border: 2px solid #444 !important; color: #f0f0f0 !important; box-shadow: 0 2px 12px rgba(0,0,0,.6) !important; }
+.high-contrast .step-card:hover,
+.high-contrast .career-card:hover,
+.high-contrast .cta-card:hover       { background: #1e1e1e !important; border-color: #ffd400 !important; }
+
+/* Text */
+.high-contrast .dashboard-welcome    { color: #ffffff !important; }
+.high-contrast .welcome-name         { color: #ffd400 !important; }
+.high-contrast .section-title        { color: #f0f0f0 !important; }
 .high-contrast .step-card h3,
-.high-contrast .cta-left h2      { color: #fff !important; }
+.high-contrast .cta-left h2          { color: #ffffff !important; }
 .high-contrast .dashboard-sub,
 .high-contrast .step-card p,
 .high-contrast .cta-left p,
-.high-contrast .section-sub      { color: #ccc !important; }
-.high-contrast .career-card:hover { background: #333 !important; }
-.high-contrast .upgrade-banner    { background: #111 !important; border: 2px solid #ff0 !important; }
-.high-contrast .premium-banner    { background: #1a1600 !important; border-color: #ffd400 !important; }
-.high-contrast .reward-store-card { background: #222 !important; border-color: #ffd400 !important; }
+.high-contrast .section-sub          { color: #aaaaaa !important; }
+.high-contrast .career-title         { color: #eeeeee !important; }
+.high-contrast .cta-arrow            { color: #ffd400 !important; }
+
+/* Banners */
+.high-contrast .upgrade-banner       { background: #0d1a1b !important; border: 2px solid #ffd400 !important; }
+.high-contrast .upgrade-text h2      { color: #fff !important; }
+.high-contrast .upgrade-text p       { color: #bbb !important; }
+.high-contrast .upgrade-btn          { background: #ffd400 !important; color: #000 !important; }
+.high-contrast .premium-banner       { background: #161100 !important; border-color: #ffd400 !important; }
+.high-contrast .premium-banner strong { color: #fff !important; }
+.high-contrast .premium-banner p     { color: #bbb !important; }
+
+/* Reward store */
+.high-contrast .reward-store-card    { background: #1a1600 !important; border: 2px solid #ffd400 !important; }
 .high-contrast .reward-store-copy h3,
-.high-contrast .reward-store-copy p { color: #fff !important; }
+.high-contrast .reward-store-copy p  { color: #f0f0f0 !important; }
+.high-contrast .reward-store-btn     { background: #ffd400 !important; color: #000 !important; }
 
 /* ─────────────────────────────────────────────
    SWITCH ACCESS

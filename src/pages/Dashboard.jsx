@@ -126,13 +126,6 @@ export default function Dashboard() {
           >
             {highContrast ? `🌑 ${t('High Contrast: ON')}` : `🌗 ${t('High Contrast')}`}
           </button>
-          <button
-            className={`a11y-btn ${switchAccess ? 'active' : ''}`}
-            onClick={toggleSwitchAccess}
-            aria-pressed={switchAccess}
-          >
-            {switchAccess ? `⌨️ ${t('Switch Access: ON')}` : `⌨️ ${t('Switch Access')}`}
-          </button>
           <button className="a11y-btn" onClick={cycleFontSize}>
             🔤 {t('Text')}: {fontLabel}
           </button>

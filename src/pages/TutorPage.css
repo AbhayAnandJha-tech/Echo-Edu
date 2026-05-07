@@ -431,13 +431,50 @@
 }
 .amd-response-badge strong { color: #76ff03; }
 
-/* High contrast */
-.high-contrast .tutor-page { background: #000 !important; color: #fff !important; }
-.high-contrast .tutor-header { background: #111 !important; border-color: #fff !important; }
-.high-contrast .chat-bubble { background: #111 !important; color: #fff !important; border-color: #fff !important; }
-.high-contrast .chat-bubble.user { background: #1a237e !important; }
-.high-contrast .tutor-textarea { background: #111 !important; color: #fff !important; border-color: #fff !important; }
-.high-contrast .send-btn { background: #fff !important; color: #000 !important; }
+/* ─────────────────────────────────────────────
+   HIGH CONTRAST — TutorPage (rich dark theme)
+   Deep black surfaces, white text, yellow accents, vivid status colours
+───────────────────────────────────────────── */
+
+/* Page shell */
+.high-contrast.tutor-page,
+.high-contrast .tutor-page           { background: #0a0a0a !important; color: #f0f0f0 !important; }
+
+/* Header */
+.high-contrast .tutor-header         { background: #111 !important; border-bottom: 2px solid #ffd400 !important; }
+.high-contrast .tutor-back           { background: #1e1e1e !important; color: #f0f0f0 !important; border: 1px solid #555 !important; }
+.high-contrast .tutor-back:hover     { border-color: #ffd400 !important; color: #ffd400 !important; }
+.high-contrast .tutor-lang-tag       { color: #ffd400 !important; }
+
+/* Side panel */
+.high-contrast .tutor-sidepanel      { background: #111 !important; border-right: 2px solid #333 !important; }
+.high-contrast .panel-label          { color: #aaa !important; }
+.high-contrast .chapter-navigation   { background: #1a1a1a !important; border-color: #444 !important; }
+.high-contrast .chapter-nav-btn      { background: #222 !important; color: #e0e0e0 !important; border-color: #555 !important; }
+.high-contrast .chapter-nav-btn:hover { background: #2e2e2e !important; border-color: #ffd400 !important; }
+
+/* Chat area */
+.high-contrast .tutor-chat           { background: #0d0d0d !important; }
+
+/* AI (assistant) chat bubbles */
+.high-contrast .chat-bubble          { background: #181818 !important; color: #f0f0f0 !important; border: 1.5px solid #333 !important; }
+
+/* User chat bubbles */
+.high-contrast .chat-bubble.user     { background: #0d2b5e !important; color: #e8f4ff !important; border-color: #1a56b0 !important; }
+
+/* Bubble author label */
+.high-contrast .bubble-author        { color: #aaa !important; }
+.high-contrast .chat-bubble.user .bubble-author { color: #7eb8f7 !important; }
+
+/* Input area */
+.high-contrast .tutor-input-area     { background: #111 !important; border-top: 2px solid #333 !important; }
+.high-contrast .tutor-textarea       { background: #1a1a1a !important; color: #f0f0f0 !important; border: 1.5px solid #555 !important; }
+.high-contrast .tutor-textarea:focus { border-color: #ffd400 !important; outline: none !important; }
+.high-contrast .tutor-textarea::placeholder { color: #666 !important; }
+
+/* Send button */
+.high-contrast .send-btn             { background: #ffd400 !important; color: #000 !important; font-weight: 800 !important; }
+.high-contrast .send-btn:hover       { background: #ffe033 !important; }
 
 /* ===== GAMIFICATION STYLES ===== */
 
@@ -759,25 +796,12 @@
   cursor: not-allowed;
 }
 
-/* High contrast gamification adjustments */
-.high-contrast .chapter-progress {
-  background: #333 !important;
-  border-color: #fff !important;
-}
-
-.high-contrast .progress-header {
-  color: #fff !important;
-}
-
-.high-contrast .chapter-navigation {
-  background: #444 !important;
-  border-color: #fff !important;
-}
-
-.high-contrast .gamification-summary {
-  background: linear-gradient(135deg, #444, #666) !important;
-  border-color: #ffd700 !important;
-}
+/* High contrast — gamification panel */
+.high-contrast .chapter-progress     { background: #181818 !important; border: 2px solid #444 !important; }
+.high-contrast .progress-header      { color: #f0f0f0 !important; }
+.high-contrast .progress-bar-inner   { background: linear-gradient(90deg, #ffd400, #ff9800) !important; }
+.high-contrast .chapter-navigation   { background: #1e1e1e !important; border-color: #555 !important; }
+.high-contrast .gamification-summary { background: linear-gradient(135deg, #1e1e1e, #2a2a2a) !important; border: 2px solid #ffd400 !important; }
 
 .simple-mode .tutor-chat,
 .simple-mode .tutor-input-area,
@@ -900,17 +924,9 @@
   padding: 6px 18px;
 }
 
-/* High-contrast overrides */
-.high-contrast .mic-btn {
-  background: #fff !important;
-  color: #000 !important;
-}
-.high-contrast .mic-btn.listening {
-  background: #ff4444 !important;
-  color: #fff !important;
-}
-.high-contrast .stop-speaking-btn {
-  background: #222 !important;
-  color: #ff8888 !important;
-  border-color: #ff4444 !important;
-}
+/* High-contrast — voice buttons */
+.high-contrast .mic-btn              { background: #1e1e1e !important; color: #f0f0f0 !important; border: 2px solid #555 !important; }
+.high-contrast .mic-btn:hover        { border-color: #ffd400 !important; color: #ffd400 !important; }
+.high-contrast .mic-btn.listening    { background: #6b0000 !important; color: #fff !important; border-color: #ff4444 !important; }
+.high-contrast .stop-speaking-btn    { background: #1a0000 !important; color: #ff6b6b !important; border: 2px solid #ff4444 !important; }
+.high-contrast .stop-speaking-btn:hover { background: #2a0000 !important; border-color: #ff6b6b !important; }
