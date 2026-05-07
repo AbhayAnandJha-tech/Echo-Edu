@@ -673,3 +673,145 @@
 .font-size-xlarge h1 { font-size: 2rem !important; }
 .font-size-xlarge h2 { font-size: 1.6rem !important; }
 .font-size-xlarge h3 { font-size: 1.35rem !important; }
+
+/* ─────────────────────────────────────────────
+   ACCOUNT PAGE
+───────────────────────────────────────────── */
+.account-info {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* Avatar */
+.account-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--teal-mid), var(--teal));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  color: #fff;
+  font-weight: 900;
+  margin: 0 auto 28px;
+  box-shadow: 0 6px 20px rgba(0,52,63,.18);
+  user-select: none;
+}
+
+/* Card wrapper */
+.account-card {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px 32px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 20px;
+}
+.account-card-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-soft);
+  margin-bottom: 16px;
+}
+
+/* Rows */
+.account-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.account-row:last-child { border-bottom: none; }
+
+.account-row span {
+  font-size: 14px;
+  color: var(--text-mid);
+  font-weight: 600;
+  min-width: 60px;
+  flex-shrink: 0;
+}
+.account-row strong {
+  font-size: 15px;
+  color: var(--text-dark);
+  font-weight: 700;
+  text-align: right;
+  word-break: break-all;
+}
+
+/* Plan badge */
+.account-row strong.free {
+  color: var(--teal-mid);
+  background: var(--teal-light);
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+.account-row strong.premium {
+  color: #7a5800;
+  background: #fff8dc;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+/* Action buttons */
+.account-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+.account-actions .dash-card-btn {
+  flex: 1;
+  min-width: 160px;
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: 2px solid var(--border);
+  background: var(--white);
+  color: var(--text-dark);
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s;
+}
+.account-actions .dash-card-btn:hover {
+  border-color: var(--teal-mid);
+  color: var(--teal-mid);
+  background: var(--teal-light);
+}
+.account-actions .logout-btn {
+  flex: 1;
+  min-width: 120px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #e53935, #c62828);
+  color: #fff;
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all .2s;
+  box-shadow: 0 4px 14px rgba(229,57,53,.3);
+}
+.account-actions .logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(229,57,53,.45);
+}
+
+/* High-contrast overrides */
+.high-contrast .account-card        { background: #141414 !important; border-color: #333 !important; }
+.high-contrast .account-card-title  { color: #888 !important; }
+.high-contrast .account-row         { border-color: #2a2a2a !important; }
+.high-contrast .account-row span    { color: #aaa !important; }
+.high-contrast .account-row strong  { color: #f0f0f0 !important; }
+.high-contrast .account-row strong.free    { background: #0d2b1e !important; color: #4caf50 !important; }
+.high-contrast .account-row strong.premium { background: #1a1600 !important; color: #ffd400 !important; }
+.high-contrast .account-actions .dash-card-btn { background: #1a1a1a !important; border-color: #444 !important; color: #e0e0e0 !important; }
+.high-contrast .account-actions .dash-card-btn:hover { border-color: #ffd400 !important; color: #ffd400 !important; background: #222 !important; }

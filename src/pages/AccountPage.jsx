@@ -21,28 +21,42 @@ export default function AccountPage() {
         </div>
 
         <div className="account-info">
-          <h3>{t('Account Details')}</h3>
-          <div className="account-row">
-            <span>{t('Name')}</span>
-            <strong>{user.name}</strong>
-          </div>
-          <div className="account-row">
-            <span>{t('Email')}</span>
-            <strong>{user.email}</strong>
-          </div>
-          <div className="account-row">
-            <span>{t('Plan')}</span>
-            <strong className={user.tier}>{user.tier === 'premium' ? t('Premium') : t('Free')}</strong>
+
+          {/* Avatar */}
+          <div className="account-avatar" aria-hidden="true">
+            {user.name?.charAt(0)?.toUpperCase() || '?'}
           </div>
 
+          {/* Info card */}
+          <div className="account-card">
+            <p className="account-card-title">👤 {t('Profile')}</p>
+
+            <div className="account-row">
+              <span>{t('Name')}</span>
+              <strong>{user.name}</strong>
+            </div>
+            <div className="account-row">
+              <span>{t('Email')}</span>
+              <strong>{user.email}</strong>
+            </div>
+            <div className="account-row">
+              <span>{t('Plan')}</span>
+              <strong className={user.tier}>
+                {user.tier === 'premium' ? `⭐ ${t('Premium')}` : `✓ ${t('Free')}`}
+              </strong>
+            </div>
+          </div>
+
+          {/* Actions */}
           <div className="account-actions">
             <button className="dash-card-btn" type="button" onClick={() => navigate('/dashboard')}>
               ← {t('Go back to dashboard')}
             </button>
-            <button className="upgrade-btn" type="button" onClick={() => { logout(); navigate('/'); }}>
-              {t('Logout')}
+            <button className="logout-btn" type="button" onClick={() => { logout(); navigate('/'); }}>
+              🚪 {t('Logout')}
             </button>
           </div>
+
         </div>
       </main>
     </div>
